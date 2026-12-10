@@ -1,0 +1,39 @@
+:root {
+  --bg: #f6f7fb; --card: #ffffff; --text: #1b1f2a; --muted: #6b7280;
+  --primary: #2f4b9b; --primary-light: #e6ebf8; --border: #e3e6ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12151c; --card: #1b2030; --text: #e8ebf3; --muted: #9aa3b5;
+    --primary: #8fa8f0; --primary-light: #232b45; --border: #2c3348;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; padding-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 800; letter-spacing: 1px; color: var(--primary); font-size: 1.25rem; text-decoration: none; }
+nav a { color: var(--muted); margin-left: 16px; text-decoration: none; font-size: .95rem; }
+nav a:hover { color: var(--primary); }
+h1 { font-size: 2rem; line-height: 1.2; margin: 28px 0 8px; }
+h2 { font-size: 1.2rem; margin-top: 32px; color: var(--primary); }
+p, li { color: var(--text); }
+.muted { color: var(--muted); font-size: .92rem; }
+.hero { padding: 24px 0 8px; }
+.hero p { font-size: 1.1rem; color: var(--muted); max-width: 600px; }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 24px 0; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--muted); font-size: .95rem; }
+.badge { display: inline-block; background: var(--primary-light); color: var(--primary); font-weight: 700; font-size: .85rem; padding: 6px 12px; border-radius: 999px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+th, td { text-align: left; border-bottom: 1px solid var(--border); padding: 10px 8px; vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.todo { background: #fff4d6; color: #5a4300; padding: 1px 6px; border-radius: 4px; }
+footer { padding-top: 32px; padding-bottom: 40px; color: var(--muted); font-size: .88rem; border-top: 1px solid var(--border); margin-top: 40px; }
+footer a { color: var(--muted); margin-right: 14px; }
+a { color: var(--primary); }
